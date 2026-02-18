@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8' />
+  <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+  <title>Accessible Tab Switcher</title>
+  <link rel='stylesheet' href='style.css' />
+</head>
+<body>
+  <div class='tabs' role='tablist'><button role='tab' aria-selected='true' data-tab='a'>Overview</button><button role='tab' aria-selected='false' data-tab='b'>Specs</button></div><div id='a' class='panel'>Overview panel</div><div id='b' class='panel hidden'>Specs panel</div>
+  <script src='script.js'></script>
+</body>
+</html>

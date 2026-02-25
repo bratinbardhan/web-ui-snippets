@@ -1,0 +1,1 @@
+document.querySelectorAll('[role=tab]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[role=tab]').forEach(b=>b.setAttribute('aria-selected','false'));document.querySelectorAll('.panel').forEach(p=>p.classList.add('hidden'));btn.setAttribute('aria-selected','true');document.getElementById(btn.dataset.tab).classList.remove('hidden');}));

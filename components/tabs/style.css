@@ -1,0 +1,1 @@
+.tabs{display:flex;gap:8px;margin-bottom:12px}.tabs button{padding:8px 14px;border:1px solid #ddd;background:#fff;border-radius:8px;cursor:pointer}.tabs button[aria-selected='true']{background:#2c6e49;color:#fff}.hidden{display:none}

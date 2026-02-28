@@ -1,0 +1,1 @@
+const bd=document.getElementById('backdrop');document.getElementById('openModal').onclick=()=>bd.classList.remove('hidden');document.getElementById('closeModal').onclick=()=>bd.classList.add('hidden');document.addEventListener('keydown',e=>{if(e.key==='Escape')bd.classList.add('hidden');});

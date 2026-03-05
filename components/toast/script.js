@@ -1,0 +1,1 @@
+function showToast(msg){const el=document.createElement('div');el.className='toast';el.textContent=msg;document.getElementById('toastHost').appendChild(el);setTimeout(()=>el.remove(),2600);}document.getElementById('fireToast').onclick=()=>showToast('Saved changes');

@@ -1,0 +1,1 @@
+const btn=document.getElementById('copyBtn');btn.onclick=async()=>{await navigator.clipboard.writeText(document.getElementById('snippet').textContent);btn.textContent='Copied';setTimeout(()=>btn.textContent='Copy',1400);};

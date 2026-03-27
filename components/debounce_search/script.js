@@ -1,0 +1,1 @@
+function debounce(fn,ms){let t;return(...a)=>{clearTimeout(t);t=setTimeout(()=>fn(...a),ms);};}const q=document.getElementById('q');q.addEventListener('input',debounce(()=>{const v=q.value.toLowerCase();document.querySelectorAll('#list li').forEach(li=>{li.style.display=li.textContent.toLowerCase().includes(v)?'':'none';});},180));

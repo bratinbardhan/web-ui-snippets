@@ -1,0 +1,1 @@
+const b=document.body;if(localStorage.getItem('ui_theme')==='dark')b.classList.add('dark');document.getElementById('modeBtn').onclick=()=>{b.classList.toggle('dark');localStorage.setItem('ui_theme',b.classList.contains('dark')?'dark':'light');};

@@ -1,0 +1,1 @@
+document.getElementById('f').onsubmit=(e)=>{e.preventDefault();const v=document.getElementById('email').value.trim();document.getElementById('err').textContent=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)?'':'Enter a valid email address';};

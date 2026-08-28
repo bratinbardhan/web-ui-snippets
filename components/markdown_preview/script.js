@@ -1,0 +1,1 @@
+const s=document.getElementById('src'),o=document.getElementById('out');function upd(){o.innerHTML=s.value.replace(/^# (.*)$/gm,'<h3>$1</h3>').replace(/^- (.*)$/gm,'<li>$1</li>').replace(/\n/g,'<br>');}s.oninput=upd;upd();

@@ -1,0 +1,1 @@
+const pal=document.getElementById('pal'),cmd=document.getElementById('cmd');document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();pal.classList.toggle('hidden');cmd.focus();}if(e.key==='Escape')pal.classList.add('hidden');});
